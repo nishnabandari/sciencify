@@ -1,0 +1,18 @@
+run
+
+vs code:
+open terminal then type : (backend)
+--node server.js
+  o/p: 	MongoDB Connected
+	Server running on port 5000
+
+now open second terminal (new) then type: 
+--npx serve .
+  o/p: click http://localhost:3000
+
+then type suggestions 
+
+now open third terminal (new) then type:
+--mongosh
+--use sciencedb
+--db.suggestions.find()

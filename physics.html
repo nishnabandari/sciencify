@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Physics</title>
+<style>
+    body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        line-height: 1.6;
+        margin: 0;
+        padding: 20px;
+        background-color: #f4f4f4;
+        color: #333;
+    }
+
+    .container {
+        max-width: 900px;
+        margin: auto;
+        overflow: auto; /* Clear floats if any, though not used here */
+    }
+
+    h2.page-title { /* Added a main title for the page */
+        text-align: center;
+        color: #1c5186;
+        margin-bottom: 30px;
+        border-bottom: 2px solid #3498db;
+        padding-bottom: 10px;
+        font-size: 40px;
+    }
+
+    .project-idea {
+        background-color: #fff;
+        border: 1px solid #ddd;
+        border-radius: 8px;
+        margin-bottom: 25px;
+        padding: 20px;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        transition: box-shadow 0.3s ease-in-out;
+    }
+
+    .project-idea:hover {
+        box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+    }
+
+    .project-idea h3 {
+        color: #3498db; /* A nice blue */
+        margin-top: 0;
+        border-bottom: 1px solid #eee;
+        padding-bottom: 10px;
+        font-size: 1.8em;
+    }
+
+    .project-idea h4 {
+        color: #2980b9; /* A darker blue */
+        margin-top: 20px;
+        margin-bottom: 10px;
+        font-size: 1.3em;
+    }
+
+    .project-idea p {
+        margin-bottom: 10px;
+    }
+
+    .project-idea p strong {
+        color: #555;
+    }
+
+    .project-idea ul, .project-idea ol {
+        padding-left: 20px;
+        margin-top: 5px;
+    }
+
+    .project-idea ul li, .project-idea ol li {
+        margin-bottom: 8px;
+    }
+
+    /* Optional: Style for the category text */
+    .project-idea p:nth-of-type(1) { /* Targets the first paragraph (Category) */
+        font-style: italic;
+        color: #7f8c8d; /* A muted gray */
+    }
+
+    .project-idea p:nth-of-type(1) strong {
+        color: #34495e; /* Darker gray for "Category:" */
+    }
+
+    /* Responsive adjustments */
+    @media (max-width: 600px) {
+        body {
+            padding: 10px;
+        }
+        .project-idea {
+            padding: 15px;
+        }
+        .project-idea h3 {
+            font-size: 1.6em;
+        }
+        .project-idea h4 {
+            font-size: 1.2em;
+        }
+    }
+
+</style>
+</head>
+<body>
+
+<div class="container">
+    <h2 class="page-title">Physics</h2>
+
+    <article class="project-idea">
+        <h3>Exploring Pendulum Motion</h3>
+        <p><strong>Category:</strong> Physics, Middle School/High School</p>
+        <p><strong>Description:</strong> Investigate how factors like length of the string and mass of the bob affect the period (time for one swing) of a pendulum.</p>
+        <h4>Materials:</h4>
+        <ul>
+            <li>String</li>
+            <li>Washers or other small weights (to act as bobs)</li>
+            <li>A support stand or a secure point to hang the pendulum (e.g., edge of a table, doorway)</li>
+            <li>Meter stick or ruler</li>
+            <li>Stopwatch</li>
+            <li>Notebook and pen</li>
+        </ul>
+        <h4>Basic Steps:</h4>
+        <ol>
+            <li>Set up your pendulum by tying a weight to one end of the string and hanging the other end from the support.</li>
+            <li>Measure and record the initial length of the pendulum (from the support point to the center of the bob).</li>
+            <li>Pull the bob to a small angle (e.g., 10-15 degrees) and release it.</li>
+            <li>Measure the time it takes for 10 full swings (back and forth). Calculate the period by dividing the total time by 10.</li>
+            <li>Repeat the measurement several times for accuracy and calculate the average period.</li>
+            <li>Change the length of the pendulum (e.g., make it shorter, then longer) and repeat steps 3-5 for each length.</li>
+            <li>Change the mass of the bob (keeping the length constant) and repeat steps 3-5.</li>
+            <li>Analyze your data: How does the length affect the period? How does the mass affect the period?</li>
+        </ol>
+    </article>
+
+    <article class="project-idea">
+        <h3>Building a Simple Electric Motor</h3>
+        <p><strong>Category:</strong> Physics, High School</p>
+        <p><strong>Description:</strong> Construct a basic DC motor from simple materials to understand the principles of electromagnetism and how electrical energy is converted into mechanical energy.</p>
+        <h4>Materials:</h4>
+        <ul>
+            <li>Insulated copper wire (e.g., 22-26 gauge magnet wire)</li>
+            <li>D-cell battery</li>
+            <li>Two large paper clips</li>
+            <li>A strong small magnet (e.g., neodymium magnet)</li>
+            <li>Rubber band</li>
+            <li>Sandpaper</li>
+            <li>Cylindrical object for winding the coil (e.g., a AA battery or thick marker)</li>
+            <li>Notebook</li>
+        </ul>
+        <h4>Basic Steps:</h4>
+        <ol>
+            <li>Wrap the copper wire around the cylindrical object about 10-15 times to create a coil, leaving about 5cm of wire straight out on each side.</li>
+            <li>Carefully remove the coil from the cylinder, and wrap the straight ends around the coil loops a few times to hold it together, ensuring the ends extend straight out, opposite each other (axle).</li>
+            <li>Using sandpaper, completely remove the insulation from one wire end. On the other wire end, remove insulation from only the top half (when the coil is held horizontally). This is crucial for the motor to work.</li>
+            <li>Unbend the paper clips to create supports for the coil. Straighten one end and bend the other into a small cradle.</li>
+            <li>Use the rubber band to attach the straight ends of the paper clips to the terminals of the D-cell battery, so the cradles face upwards.</li>
+            <li>Place the magnet on the side of the battery, directly underneath where the coil will sit.</li>
+            <li>Rest the sanded ends of the coil in the paper clip cradles.</li>
+            <li>Give the coil a gentle spin. If set up correctly, it should start spinning on its own. Troubleshoot connections and sanding if it doesn't.</li>
+            <li>Observe and record what happens. Try flipping the magnet; what changes?</li>
+        </ol>
+    </article>
+
+    <article class="project-idea">
+        <h3>The Egg Drop Challenge</h3>
+        <p><strong>Category:</strong> Physics, Middle School/High School</p>
+        <p><strong>Description:</strong> Design and build a protective contraption that will prevent a raw egg from breaking when dropped from a significant height. This explores concepts like impulse, momentum, cushioning, and structural design.</p>
+        <h4>Materials:</h4>
+        <ul>
+            <li>Raw eggs</li>
+            <li>Various construction materials: cardboard, straws, plastic bags, tape, cotton balls, bubble wrap, balloons, rubber bands, paper cups, etc. (set limits if desired)</li>
+            <li>Scissors, tape</li>
+            <li>Measuring tape or meter stick</li>
+            <li>A safe place to drop the eggs from (e.g., a ladder, balcony - with adult supervision)</li>
+            <li>Notebook for design sketches and results</li>
+        </ul>
+        <h4>Basic Steps:</h4>
+        <ol>
+            <li>Brainstorm and sketch designs for a device that can absorb impact and protect the egg. Consider how to increase impact time or distribute force.</li>
+            <li>Construct your device using the allowed materials, ensuring the egg is securely placed within.</li>
+            <li>Establish a drop height (e.g., 2 meters, 5 meters). Ensure the drop zone is clear and safe.</li>
+            <li>Drop the egg in its contraption from the set height.</li>
+            <li>Carefully inspect the egg to see if it survived intact, cracked, or broke completely.</li>
+            <li>Record the results. If the egg broke, analyze why the design failed and think about improvements.</li>
+            <li>(Optional) Iterate on your design and test again. Compare different designs and their effectiveness.</li>
+        </ol>
+    </article>
+</div>
+</body>
+</html>
